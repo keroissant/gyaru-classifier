@@ -1,0 +1,23 @@
+# モデル重み（サイズ大、HF Spaces側に置く）
+*.pth
+*.pt
+
+# データセット
+dataset/
+metadata.parquet
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
